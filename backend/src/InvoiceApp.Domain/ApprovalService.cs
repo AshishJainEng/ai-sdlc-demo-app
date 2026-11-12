@@ -43,7 +43,6 @@ public class ApprovalService
         if (rejectionReason is not null)
         {
             invoice.DecisionNote = rejectionReason;
-            _repository.Update(invoice);
             return invoice;
         }
 

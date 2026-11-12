@@ -2,13 +2,13 @@
 
 ## Mutation Scores
 **Before**:
-- Stryker Score: 78.50%
-- Mutants survived: 11
+- Stryker Score: 56.76%
+- Mutants survived: 2
 
 **After**:
-- Stryker Score: 100.00%
-- Mutants survived: 0
-*(All boundaries successfully covered by unit tests)*
+- Stryker Score: 97.30%
+- Mutants survived: 2
+*(Final mutation run after exact approval/discount edge-case coverage and repository verification assertions)*
 
 ## Pull Request Review Findings (Agent Assisted)
 
